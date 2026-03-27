@@ -1,0 +1,276 @@
+name,circle,category,school,execution,reach,duration,target,resistance,book
+VESTIMENTA DA FE,2,DIVINA,ABJURAÇÃO,padrão,toque,1 dia," 1 armadura, escudo ou vestuário",-,base
+DISSIPAR MAGIA,2,UNIVERSAL,ABJURAÇÃO,padrão,médio,instantânea, 1 criatura ou 1 objeto mágico ou esfera com 3m de raio,-,base
+COURAÇA DE ALLIHANNA,2,DIVINA,ABJURAÇÃO,padrão,toque,cena,1 armadura ou vestuário,-,deuses
+ESCUDO DA FÉ,1,DIVINA,ABJURAÇÃO,reação,curto,1 turno,1 criatura,-,base
+LIBERTAÇÃO,4,UNIVERSAL,ABJURAÇÃO,padrão,curto,cena,1 criatura,-,base
+PROTEÇÃO CONTRA MAGIA,3,DIVINA,ABJURAÇÃO,padrão,toque,cena,1 criatura,-,base
+PROTEÇÃO DIVINA,1,DIVINA,ABJURAÇÃO,padrão,toque,cena,1 criatura,-,base
+RESISTENCIA A ENERGIA,1,UNIVERSAL,ABJURAÇÃO,padrão,toque,cena,1 criatura,-,base
+SUPORTE AMBIENTAL,1,DIVINA,ABJURAÇÃO,padrão,toque,1 dia,1 criatura,-,base
+ÂNCORA DIMENSIONAL,3,ARCANA,ABJURAÇÃO,padrão,curto,cena,1 criatura ou objeto,-,base
+DIFICULTAR DETECÇÃO,3,ARCANA,ABJURAÇÃO,padrão,toque,1 dia,1 criatura ou objeto,-,base
+PROTEÇÃO DE TAURON,1,DIVINA,ABJURAÇÃO,movimento,curto,cena,1 criatura que não você,-,deuses
+TRANCA ARCANA,1,ARCANA,ABJURAÇÃO,padrão,toque,permanente,1 objeto Grande ou menor,-,base
+Ventania Mística,1,UNIVERSAL,ABJURAÇÃO,padrão,pessoal,instantânea,cilindro com 9m de raio e 9m de altura,-,dragao
+ENGENHO DE MANA,5,ARCANA,ABJURAÇÃO,padrão,médio,sustentada,"disco de energia com 1,5m de diâmetro",-,base
+REFÚGIO,2,ARCANA,ABJURAÇÃO,completa,toque,1 dia,domo com 6m de raio,-,base
+DESFAZER ENGENHOCA,2,UNIVERSAL,ABJURAÇÃO,padrão,médio,instantânea,esfera com 3m de raio ou 1 criatura ou engenhoca,-,herois
+FRESCOR DE LENA,1,DIVINA,ABJURAÇÃO,padrão,pessoal,instantânea,esfera com 9m de raio,-,deuses
+ALARME,1,ARCANA,ABJURAÇÃO,padrão,curto,1 dia,esfera com 9m de raio,-,base
+ARMADURA ARCANA,1,ARCANA,ABJURAÇÃO,padrão,pessoal,cena,você,-,base
+Armadura Gélida,1,UNIVERSAL,ABJURAÇÃO,padrão,pessoal,cena,você,-,dragao
+CAMPO ANTIMAGIA,4,ARCANA,ABJURAÇÃO,padrão,pessoal,sustentada,você,-,base
+CAMPO DE FORÇA,2,ARCANA,ABJURAÇÃO,padrão,pessoal,cena,você,-,base
+ESCAPATÓRIA DE HYNINN,1,DIVINA,ABJURAÇÃO,reação,pessoal,instantânea,você,-,deuses
+GLOBO DE INVULNERABILIDADE,3,ARCANA,ABJURAÇÃO,padrão,pessoal,sustentada,você,-,base
+INSTANTE ESTOICO,1,DIVINA,ABJURAÇÃO,reação,pessoal,instantânea,você,-,deuses
+INVULNERABILIDADE,5,UNIVERSAL,ABJURAÇÃO,padrão,pessoal,cena,você,-,base
+ORBE DO OCEANO,1,DIVINA,ABJURAÇÃO,padrão,pessoal,sustentada,você,-,deuses
+SIGILO DE SSZZAAS,1,DIVINA,ABJURAÇÃO,padrão,pessoal,1 dia,você,-,deuses
+TRAIÇÃO DA LÂMINA,2,DIVINA,ABJURAÇÃO,padrão,curto,cena ou até ser descarregado, 1 arma em posse de uma criatura,ver texto,deuses
+RUNA DE PROTEÇÃO,2,UNIVERSAL,ABJURAÇÃO,1 hora,toque,permanente até ser descarregada,esfera com 6m de raio,ver texto,base
+APRISIONAMENTO,5,ARCANA,ABJURAÇÃO,completa,curto,permanente,1 criatura,Vontade anula,base
+SANTUÁRIO,1,DIVINA,ABJURAÇÃO,padrão,toque,cena,1 criatura,Vontade anula,base
+CÚPULA DE REPULSÃO,4,DIVINA,ABJURAÇÃO,padrão,pessoal,sustentada,você,Vontade anula,base
+LÁGRIMAS DE WYNNA,5,DIVINA,ABJURAÇÃO,padrão,curto,instantânea,1 criatura,Vontade parcial,base
+BANIMENTO,3,DIVINA,ABJURAÇÃO,extra,curto,instantânea,1 criatura,Vontade parcial,base
+AURA DIVINA,5,DIVINA,ABJURAÇÃO,padrão,pessoal,cena,esfera com 9m de raio,Vontade parcial,base
+CÍRCULO DA JUSTIÇA,2,DIVINA,ABJURAÇÃO,completa,curto,1 dia,esfera com 9m de raio,Vontade parcial,base
+TRAIÇÃO MÁGICA,2,UNIVERSAL,ABJURAÇÃO,padrão,curto,instantânea,1 criatura,Vontade reduz à metade,deuses
+GLOBO DA VERDADE DE GWEN,2,DIVINA,ADIVINHAÇÃO,padrão,curto,cena, 1 globo,-,base
+CONDIÇÃO,2,DIVINA,ADIVINHAÇÃO,padrão,curto,cena, até 5 criaturas,-,base
+MAPEAR,2,ARCANA,ADIVINHAÇÃO,padrão,toque,cena, superfície ou objeto plano,-,base
+MENTE DIVINA,2,DIVINA,ADIVINHAÇÃO,padrão,toque,cena,1 criatura,-,base
+AVISO,1,UNIVERSAL,ADIVINHAÇÃO,movimento,longo,instantânea,1 criatura,-,base
+ORIENTAÇÃO,1,DIVINA,ADIVINHAÇÃO,padrão,curto,1 rodada,1 criatura,-,base
+SONHO,4,ARCANA,ADIVINHAÇÃO,10 minutos,ilimitado,ver texto,1 criatura viva,-,base
+LENDAS E HISTÓRIAS,3,UNIVERSAL,ADIVINHAÇÃO,padrão,toque,sustentada,"1 criatura, objeto ou local",-,base
+LIGAÇÃO TELEPÁTICA,2,ARCANA,ADIVINHAÇÃO,padrão,toque,1 dia,2 criaturas voluntárias,-,base
+DETECTAR AMEAÇAS,1,DIVINA,ADIVINHAÇÃO,padrão,pessoal," cena, até ser descarregada",esfera com 18m de raio,-,base
+LOCALIZAÇÃO,2,ARCANA,ADIVINHAÇÃO,padrão,pessoal,cena,esfera com 90m de raio,-,base
+PROJETAR CONSCIENCIA,5,UNIVERSAL,ADIVINHAÇÃO,padrão,ilimitado, sustentada,local ou criatura conhecidos,-,base
+ALTERAR DESTINO,5,ARCANA,ADIVINHAÇÃO,reação,pessoal,instantânea,você,-,base
+AUGÚRIO,2,DIVINA,ADIVINHAÇÃO,completa,pessoal,instantânea,você,-,base
+COMUNHÃO COM A NATUREZA,3,DIVINA,ADIVINHAÇÃO,completa,pessoal,1 dia,você,-,base
+CONCENTRAÇÃO DE COMBATE,1,ARCANA,ADIVINHAÇÃO,livre,pessoal, 1 rodada,você,-,base
+CONTATO EXTRAPLANAR,3,ARCANA,ADIVINHAÇÃO,completa,pessoal,1 dia,você,-,base
+FAREJAR FORTUNA,1,ARCANA,ADIVINHAÇÃO,padrão,pessoal,cena,você,-,herois
+FUTURO MELHOR,1,DIVINA,ADIVINHAÇÃO,reação,pessoal,instantânea,você,-,deuses
+PERCEPÇÃO RUBRA,1,UNIVERSAL,ADIVINHAÇÃO,padrão,pessoal,cena,você,-,deuses
+PREMONIÇÃO,4,DIVINA,ADIVINHAÇÃO,padrão,pessoal,cena,você,-,base
+VIAGEM ONÍRICA,2,ARCANA,ADIVINHAÇÃO,padrão,pessoal,cena,você,-,herois
+VISÃO DA VERDADE,4,UNIVERSAL,ADIVINHAÇÃO,movimento,pessoal,cena,você,-,base
+VISÃO MÍSTICA,1,UNIVERSAL,ADIVINHAÇÃO,padrão,pessoal,cena,você,-,base
+VOZ DIVINA,2,DIVINA,ADIVINHAÇÃO,padrão,pessoal,cena,você,-,base
+COMPREENSÃO,1,UNIVERSAL,ADIVINHAÇÃO,padrão,toque,cena, 1 criatura ou texto,Vontade anula,base
+VIDÊNCIA,3,UNIVERSAL,ADIVINHAÇÃO,completa,ilimitado,sustentada,1 criatura,Vontade anula,base
+DESCOBRIR FRAQUEZA,1,ARCANA,ADIVINHAÇÃO,movimento,curto, instantânea,1 criatura,Vontade evita,herois
+CONVOCAÇÃO INSTANTANEA,3,ARCANA,CONVOCAÇÃO,padrão,ilimitado,instantânea, 1 objeto de até 2 espaços,-,base
+SEMIPLANO,5,ARCANA,CONVOCAÇÃO,completa,curto,1 dia, semiplano com 30m de lado,-,base
+CONJURAR MONSTRO,1,ARCANA,CONVOCAÇÃO,completa,curto,sustentada,1 criatura conjurada,-,base
+ESPÍRITO BALÍSTICO,1,ARCANA,CONVOCAÇÃO,padrão,curto,sustentada,1 criatura conjurada,-,herois
+POSSE DE ARSENAL,1,DIVINA,CONVOCAÇÃO,padrão,pessoal,1 dia,1 item empunhado,-,deuses
+TRANSPOSIÇÃO,2,ARCANA,CONVOCAÇÃO,padrão,curto,instantânea,2 criaturas voluntárias,-,herois
+PREPARAÇÃO DE BATALHA,2,UNIVERSAL,CONVOCAÇÃO,padrão,toque,permanente até ser descarregado,até 2 itens que você possua,-,npcs
+TELETRANSPORTE,3,ARCANA,CONVOCAÇÃO,padrão,toque, instantânea,até 5 criaturas voluntárias,-,base
+MONTARIA ARCANA,2,ARCANA,CONVOCAÇÃO,padrão,curto,1 dia,criatura conjurada,-,base
+SERVO DIVINO,3,DIVINA,CONVOCAÇÃO,padrão,curto,cena ou até ser descarregada,criatura conjurada,-,base
+SERVOS INVISÍVEIS,2,ARCANA,CONVOCAÇÃO,padrão,longo,cena,criatura conjurada,-,base
+CAMINHOS DA NATUREZA,1,DIVINA,CONVOCAÇÃO,padrão,curto,1 dia,criaturas escolhidas,-,base
+GUARDIÃO DIVINO,4,DIVINA,CONVOCAÇÃO,padrão,curto,cena ou até ser descarregado,elemental de luz invocado,-,base
+CRIAR ELEMENTOS,1,DIVINA,CONVOCAÇÃO,padrão,curto,instantânea,elemento escolhido,-,base
+INVOCAR FAGULHA ELEMENTAL,2,ARCANA,CONVOCAÇÃO,completa,curto,sustentada,familiar elemental,-,ameacas
+ASSOBIO PERIGOSO,1,ARCANA,CONVOCAÇÃO,padrão,pessoal,especial,grupo de criaturas conjuradas,-,herois
+MÃO PODEROSA DE TALUDE,4,ARCANA,CONVOCAÇÃO,padrão,médio,sustentada,mão gigante de energia,-,base
+Nuvem Tempestuosa,1,ARCANA,CONVOCAÇÃO,padrão,curto,sustentada,nuvem com 3m de diâmetro,-,dragao
+NEVOA,1,UNIVERSAL,CONVOCAÇÃO,padrão,curto,cena,nuvem com 6m de raio e 6m de altura,-,base
+CONJURAR ELEMENTAL,4,ARCANA,CONVOCAÇÃO,completa,médio,sustentada,parceiro elemental,-,base
+VIAGEM PLANAR,4,UNIVERSAL,CONVOCAÇÃO,completa,toque, instantânea,pessoal,-,base
+ARMA ESPIRITUAL,1,DIVINA,CONVOCAÇÃO,padrão,pessoal,cena,você,-,base
+SALTO DIMENSIONAL,2,ARCANA,CONVOCAÇÃO,padrão,curto, instantânea,você,-,base
+VIAGEM ARBÓREA,3,DIVINA,CONVOCAÇÃO,completa,pessoal,cena,você,-,base
+BURACO NEGRO,5,UNIVERSAL,CONVOCAÇÃO,completa,longo,3 rodadas,buraco negro,Fortitude parcial,base
+SOCO DE ARSENAL,2,DIVINA,CONVOCAÇÃO,padrão,médio, instantânea,1 criatura,Fortitude parcial,base
+ENXAME RUBRO DE ICHABOD,3,ARCANA,CONVOCAÇÃO,padrão,médio,sustentada, 1 enxame Grande (quadrado de 3m),Fortitude reduz à metade,base
+ENXAME DE PESTES,2,DIVINA,CONVOCAÇÃO,completa,médio,sustentada,"1 enxame Médio (quadrado de 1,5m)",Fortitude reduz à metade,base
+AMARRAS ETÉREAS,2,ARCANA,CONVOCAÇÃO,padrão,médio,cena,1 criatura,Reflexos anula,base
+TEIA,1,ARCANA,CONVOCAÇÃO,padrão,curto,cena,cubo com 6m de lado,Reflexos anula,base
+CHUVA DE METEOROS,5,ARCANA,CONVOCAÇÃO,completa,longo,instantânea,cubo com 18m de lado,Reflexos parcial,base
+AÇOITE FLAMEJANTE,1,ARCANA,CONVOCAÇÃO,padrão,pessoal,sustentada,ver texto,Reflexos parcial,ameacas
+MOMENTO DE TORMENTA,2,UNIVERSAL,CONVOCAÇÃO,completa,pessoal,sustentada,cubo de 30m,ver texto,ameacas
+ÁREA ESCORREGADIA,1,ARCANA,CONVOCAÇÃO,padrão,curto,cena,cubo de 3m ou 1 objeto,ver texto,base
+INTERVENÇÃO DIVINA,5,DIVINA,CONVOCAÇÃO,completa,ver texto,ver texto,ver texto,ver texto,base
+BÊNÇÃO,1,DIVINA,ENCANTAMENTO,padrão,curto,cena, aliados,-,base
+DESPERTAR CONSCIENCIA,3,DIVINA,ENCANTAMENTO,completa,toque,1 dia,1 animal ou planta,-,base
+ALIADO ANIMAL,2,DIVINA,ENCANTAMENTO,padrão,curto,1 dia,1 animal prestativo,-,base
+HEROÍSMO,3,DIVINA,ENCANTAMENTO,padrão,toque,cena,1 criatura,-,base
+CONCEDER MILAGRE,4,DIVINA,ENCANTAMENTO,padrão,toque,permanente até ser descarregada,1 criatura,-,base
+ORAÇÃO,2,DIVINA,ENCANTAMENTO,padrão,curto, sustentada,todas as criaturas,-,base
+EUFORIA DE VALKARIA,1,DIVINA,ENCANTAMENTO,padrão,pessoal,cena,você,-,deuses
+PAIXÃO DE MARAH,1,DIVINA,ENCANTAMENTO,padrão,pessoal,cena,você,-,deuses
+VOZ DA RAZÃO,1,DIVINA,ENCANTAMENTO,padrão,pessoal,cena,você,-,deuses
+MARIONETE,4,ARCANA,ENCANTAMENTO,padrão,médio,sustentada,1 criatura,Fortitude anula,base
+DESAFIO CORAJOSO,2,ARCANA,ENCANTAMENTO,padrão,curto,sustentada, 1 criatura voluntária,Vontade anula,herois
+ACALMAR ANIMAL,1,DIVINA,ENCANTAMENTO,padrão,curto,cena,1 animal,Vontade anula,base
+HIPNOTISMO,1,ARCANA,ENCANTAMENTO,padrão,curto, ld4 rodadas,1 animal ou humanoide,Vontade anula,base
+MARCA DA OBEDIÊNCIA,2,UNIVERSAL,ENCANTAMENTO,padrão,toque,cena,1 criatura,Vontade anula,base
+ALTERAR MEMÓRIA,4,ARCANA,ENCANTAMENTO,padrão,toque,instantânea,1 criatura,Vontade anula,base
+MISSÃO DIVINA,3,DIVINA,ENCANTAMENTO,padrão,curto,1 semana ou até ser descarregada,1 criatura,Vontade anula,base
+POSSESSÃO,5,ARCANA,ENCANTAMENTO,padrão,longo,1 dia,1 criatura,Vontade anula,base
+COMANDO,1,DIVINA,ENCANTAMENTO,padrão,curto, 1 rodada,1 humanoide,Vontade anula,base
+SUSSURROS INSANOS,2,ARCANA,ENCANTAMENTO,padrão,curto,cena,1 humanoide,Vontade anula,base
+ENFEITIÇAR,1,ARCANA,ENCANTAMENTO,padrão,curto,cena,1 humanoide,Vontade anula,base
+DISCRIÇÃO,1,UNIVERSAL,ENCANTAMENTO,padrão,toque,cena,você ou 1 objeto,Vontade anula,herois
+LEGIÃO,5,ARCANA,ENCANTAMENTO,padrão,médio,sustentada, até 10 criaturas na área,Vontade parcial,base
+IMOBILIZAR,3,UNIVERSAL,ENCANTAMENTO,padrão,curto,cena,1 animal ou humanoide,Vontade parcial,base
+TRANQUILIDADE,1,DIVINA,ENCANTAMENTO,padrão,curto,cena,1 animal ou humanoide,Vontade parcial,base
+ADAGA MENTAL,1,ARCANA,ENCANTAMENTO,padrão,curto,instantânea,1 criatura,Vontade parcial,base
+SELO DE MANA,3,UNIVERSAL,ENCANTAMENTO,padrão,toque,cena,1 criatura,Vontade parcial,base
+PALAVRA PRIMORDIAL,5,UNIVERSAL,ENCANTAMENTO,padrão,curto, instantânea,1 criatura com menos níveis que você,Vontade parcial,base
+SONO,1,ARCANA,ENCANTAMENTO,padrão,curto,cena,1 humanoide,Vontade parcial,base
+DESESPERO ESMAGADOR,2,ARCANA,ENCANTAMENTO,padrão,pessoal,cena,code de 6m,Vontade parcial,base
+TEMPESTADE DIVINA,2,DIVINA,EVOCAÇÃO,completa,longo,sustentada, cilindro com 15m de raio e 15m de altura,-,base
+CURAR FERIMENTOS,1,DIVINA,EVOCAÇÃO,padrão,toque,instantânea,1 criatura,-,base
+PURIFICAÇÃO,2,DIVINA,EVOCAÇÃO,padrão,toque, instantânea,1 criatura,-,base
+SEGUNDA CHANCE,5,DIVINA,EVOCAÇÃO,padrão,toque, instantânea,1 criatura,-,base
+Chuva,1,DIVINA,EVOCAÇÃO,movimento,curto,sustentada,cilindro com 9m de raio e 9m de altura,-,dragao
+SOPRO DA SALVAÇÃO,3,DIVINA,EVOCAÇÃO,padrão,pessoal, instantânea,cone de 9m,-,base
+SETA INFALIVEL DE TALUDE,1,ARCANA,EVOCAÇÃO,padrão,médio, instantânea,criaturas escolhidas,-,base
+CÍRCULO DA. RESTAURAÇÃO,4,DIVINA,EVOCAÇÃO,padrão,curto, 5 rodadas,esfera com 3m de raio,-,base
+DISPERSAR AS TREVAS,3,DIVINA,EVOCAÇÃO,padrão,pessoal,ver texto,esfera com 6m de raio,-,base
+Aura Restauradora,3,DIVINA,EVOCAÇÃO,padrão,pessoal,sustentada,esfera com 6m de raio,-,dragao
+CONSAGRAR,1,DIVINA,EVOCAÇÃO,padrão,longo,1 dia,esfera com 9m de raio,-,base
+CONTROLAR FOGO,2,DIVINA,EVOCAÇÃO,padrão,curto,cena,ver texto,-,base
+ARMADURA ELEMENTAL,1,ARCANA,EVOCAÇÃO,padrão,pessoal,cena,você,-,herois
+EMULAR MAGIA,2,UNIVERSAL,EVOCAÇÃO,movimento,pessoal,cena,você,-,herois
+MANTO DO CRUZADO,4,DIVINA,EVOCAÇÃO,padrão,pessoal,sustentada,você,-,base
+PODER DE KALLYADRANOCH,1,DIVINA,EVOCAÇÃO,movimento,pessoal,1 turno,você,-,deuses
+SORRISO DA FORTUNA,1,DIVINA,EVOCAÇÃO,padrão,pessoal,"1 dia, até ser descarregada",você,-,deuses
+DESPEDAÇAR,1,DIVINA,EVOCAÇÃO,padrão,curto,instantânea, 1 criatura ou objeto mundano Pequeno,Fortitude parcial,base
+DARDO GÉLIDO,1,ARCANA,EVOCAÇÃO,padrão,curto,instantânea,1 criatura,Fortitude parcial,ameacas
+RAIO POLAR,4,ARCANA,EVOCAÇÃO,padrão,médio, instantânea,1 criatura,Fortitude parcial,base
+Toque Álgido,3,ARCANA,EVOCAÇÃO,padrão,toque,instantânea,1 criatura,Fortitude parcial,dragao
+Toque Congelante,1,ARCANA,EVOCAÇÃO,padrão,toque,instantânea,1 criatura,Fortitude parcial,dragao
+Impacto Fulminante,3,ARCANA,EVOCAÇÃO,padrão,curto,instantânea,1 criatura,Fortitude parcial,dragao
+Hálito Peçonhento,3,UNIVERSAL,EVOCAÇÃO,padrão,pessoal,instantânea,cone de 9m,Fortitude parcial,dragao
+SOPRO DAS UIVANTES,2,ARCANA,EVOCAÇÃO,padrão,pessoal, instantânea,cone de 9m,Fortitude parcial,base
+TALHO INVISÍVEL DE EDAUROS,4,ARCANA,EVOCAÇÃO,padrão,pessoal, instantânea,cone de 9m,Fortitude parcial,base
+DEFLAGRAÇÃO DE MANA,5,ARCANA,EVOCAÇÃO,completa,pessoal,instantânea,esfera com 15m de raio,Fortitude parcial,base
+Detonação Congelante,1,ARCANA,EVOCAÇÃO,padrão,pessoal,instantânea,esfera com 6m de raio,Fortitude parcial,dragao
+TOQUE CHOCANTE,1,ARCANA,EVOCAÇÃO,padrão,toque, instantânea,1 criatura,Fortitude reduz à metade,base
+EXPLOSÃO DE CHAMAS,1,ARCANA,EVOCAÇÃO,padrão,pessoal,instantânea,cone de 6m,Fortitude reduz à metade,base
+Disparo Gélido,1,ARCANA,EVOCAÇÃO,padrão,médio,instantânea,1 criatura,Fortitude reduz à metade,dragao
+Raio de Plasma,4,ARCANA,EVOCAÇÃO,padrão,médio,instantânea,linha,Fortitude reduz à metade,dragao
+ERUPÇÃO GLACIAL,3,ARCANA,EVOCAÇÃO,padrão,médio,instantânea, quadrado de 6m de lado,Reflexos parcial,base
+LANÇA ÍGNEA DE ALEPH,3,ARCANA,EVOCAÇÃO,padrão,médio,instantânea,1 criatura,Reflexos parcial,base
+FLECHA DE LUZ,1,UNIVERSAL,EVOCAÇÃO,padrão,médio,instantânea,1 criatura,Reflexos parcial,deuses
+FLECHA ACIDA,2,ARCANA,EVOCAÇÃO,padrão,médio,instantânea,1 criatura ou objeto,Reflexos parcial,base
+BARRAGEM ELEMENTAL DE VECTORIUS,5,ARCANA,EVOCAÇÃO,padrão,longo,instantânea,4 esferas elementais,Reflexos parcial,base
+COLERA DE AZGHER,4,DIVINA,EVOCAÇÃO,padrão,médio,instantânea,esfera com 6m de raio,Reflexos parcial,base
+Necrofogo,2,UNIVERSAL,EVOCAÇÃO,padrão,pessoal,instantânea,linha de 15m,Reflexos parcial,dragao
+KATANA CELESTIAL,5,DIVINA,EVOCAÇÃO,padrão,pessoal,instantânea,linha de 60m ou duas linhas de 30m,Reflexos parcial,ameacas
+RELÂMPAGO FLAMEJANTE DE REYNARD,4,ARCANA,EVOCAÇÃO,2 rodadas,médio, sustentada, bolas de fogo e relâmpagos,Reflexos reduz à metade,base
+SIROCO DE AZGHER,1,DIVINA,EVOCAÇÃO,padrão,curto,instantânea,1 criatura,Reflexos reduz à metade,deuses
+Geiser Cáustico,1,ARCANA,EVOCAÇÃO,padrão,médio,instantânea,cilindro com 3m de diâmetro e 3m de altura,Reflexos reduz à metade,dragao
+COLUNA DE CHAMAS,3,DIVINA,EVOCAÇÃO,padrão,longo,instantânea,cilindro com 3m de raio e 30m de altura,Reflexos reduz à metade,base
+MATA-DRAGÃO,5,ARCANA,EVOCAÇÃO,2 rodadas,pessoal,instantânea,cone de 30m,Reflexos reduz à metade,base
+BOLA DE FOGO,2,ARCANA,EVOCAÇÃO,padrão,médio,instantânea,esfera com 6m de raio,Reflexos reduz à metade,base
+JATO CORROSIVO,1,ARCANA,EVOCAÇÃO,padrão,pessoal,instantânea,linha,Reflexos reduz à metade,ameacas
+RELAMPAGO,2,ARCANA,EVOCAÇÃO,padrão,médio, instantânea,linha,Reflexos reduz à metade,base
+LUZ,1,UNIVERSAL,EVOCAÇÃO,padrão,curto,cena,1 objeto,ver texto,base
+FÚRIA DO PANTEÃO,5,DIVINA,EVOCAÇÃO,completa,longo,sustentada,cubo de 90m,ver texto,base
+TERREMOTO,4,DIVINA,EVOCAÇÃO,padrão,longo, 1 rodada,esfera com 30m de raio,ver texto,base
+RAIO SOLAR,2,DIVINA,EVOCAÇÃO,padrão,médio, instantânea,linha,ver texto,base
+MURALHA ELEMENTAL,3,ARCANA,EVOCAÇÃO,padrão,médio,cena,muralha de energia,ver texto,base
+BOFETADA DE NIMB,1,DIVINA,EVOCAÇÃO,padrão,curto,instantânea,1 humanoide,Vontade parcial,deuses
+FURIA DOS ANTEPASSADOS,1,DIVINA,EVOCAÇÃO,padrão,curto,instantânea,1 humanoide,Vontade parcial,deuses
+PUNIÇÃO DO PROFANO,2,DIVINA,EVOCAÇÃO,padrão,curto,instantânea,1 humanoide,Vontade reduz à metade,deuses
+CAMUFLAGEM ILUSÓRIA,2,ARCANA,ILUSÃO,padrão,toque,cena,1 criatura,-,base
+DUPLICATA ILUSÓRIA,4,ARCANA,ILUSÃO,padrão,médio,cena,cópia ilusória,-,base
+SILENCIO,2,DIVINA,ILUSÃO,padrão,médio, sustentada,esfera com 6m de raio,-,base
+APARÊNCIA PERFEITA,2,ARCANA,ILUSÃO,padrão,pessoal,cena,você,-,base
+IMAGEM ESPELHADA,1,ARCANA,ILUSÃO,padrão,pessoal,cena,você,-,base
+INVISIBILIDADE,2,ARCANA,ILUSÃO,livre,pessoal,1 rodada,você,-,base
+MANTO DE SOMBRAS,3,UNIVERSAL,ILUSÃO,padrão,pessoal,sustentada,você,-,base
+PERTURBAÇÃO SOMBRIA,1,DIVINA,ILUSÃO,padrão,pessoal,cena,você,-,deuses
+EXPLOSÃO CALEIDOSCÓPICA,4,ARCANA,ILUSÃO,padrão,curto,instantânea,esfera com 6m de raio,Fortitude parcial,base
+ESCULPIR SONS,2,ARCANA,ILUSÃO,padrão,médio,cena, 1 criatura ou objeto,Vontade anula,base
+DISTRAÇÃO FUGAZ,1,ARCANA,ILUSÃO,padrão,curto,instantânea,1 humanoide,Vontade anula,herois
+RÉQUIEM,5,ARCANA,ILUSÃO,completa,curto, sustentada,criaturas escolhidas,Vontade anula,base
+ILUSAO LACERANTE,3,ARCANA,ILUSÃO,padrão,médio,sustentada,cubo de 9m,Vontade anula,base
+CRIAR ILUSÃO,1,ARCANA,ILUSÃO,padrão,médio,cena,"ilusão que se estende a até 4 cubos de 1,5m",Vontade desacredita,base
+DISFARCE ILUSÓRIO,1,ARCANA,ILUSÃO,padrão,pessoal,cena,você,Vontade desacredita,base
+MIRAGEM,3,ARCANA,ILUSÃO,padrão,longo,1 dia,cubo de até 90m de lado,Vontade desacredita,base
+SOMBRA ASSASSINA,5,ARCANA,ILUSÃO,padrão,curto,cena,1 criatura,Vontade parcial,base
+LEQUE CROMÁTICO,1,ARCANA,ILUSÃO,padrão,pessoal,instantânea,"cone de 4,5m",Vontade parcial,base
+SERVO MORTO-VIVO,3,UNIVERSAL,NECROMANCIA,completa,toque, instantânea,1 criatura,-,base
+REANIMAÇÃO IMPURA,5,DIVINA,NECROMANCIA,completa,toque,cena,1 criatura,-,base
+CONJURAR MORTOS-VIVOS,2,UNIVERSAL,NECROMANCIA,completa,curto,sustentada,6 mortos-vivos,-,ameacas
+ANULAR A LUZ,3,DIVINA,NECROMANCIA,padrão,pessoal, ver texto,esfera com 6m de raio,-,base
+AURA DE MORTE,2,ARCANA,NECROMANCIA,padrão,pessoal,cena,esfera com 6m de raio,-,herois
+TENTACULOS DE TREVAS,3,ARCANA,NECROMANCIA,padrão,médio,cena,esfera com 6m de raio,-,base
+PROFANAR,1,DIVINA,NECROMANCIA,padrão,longo,1 dia,esfera com 9m de raio,-,base
+MURALHA DE OSSOS,4,UNIVERSAL,NECROMANCIA,padrão,médio,cena,muro de ossos,-,base
+CORAÇÃO IMORTAL,3,UNIVERSAL,NECROMANCIA,padrão,pessoal,cena,você,-,herois
+VITALIDADE FANTASMA,1,ARCANA,NECROMANCIA,padrão,pessoal, instantânea,você,-,base
+LIGAÇÃO SOMBRIA,4,DIVINA,NECROMANCIA,padrão,longo,1 dia,1 criatura,Fortitude anula,base
+ROGAR MALDIÇÃO,2,DIVINA,NECROMANCIA,padrão,curto, sustentada,1 criatura,Fortitude anula,base
+CRANIO VOADOR DE VLADISLAY,2,ARCANA,NECROMANCIA,padrão,médio,instantânea,1 criatura,Fortitude parcial,base
+FERVER SANGUE,3,ARCANA,NECROMANCIA,padrão,curto,sustentada,1 criatura,Fortitude parcial,base
+RAIO DO ENFRAQUECIMENTO,1,ARCANA,NECROMANCIA,padrão,curto,cena,1 criatura,Fortitude parcial,base
+TOQUE VAMPÍRICO,2,ARCANA,NECROMANCIA,padrão,toque, instantânea,1 criatura,Fortitude reduz à metade,base
+INFLIGIR FERIMENTOS,1,DIVINA,NECROMANCIA,padrão,toque,instantânea,1 criatura,Fortitude reduz à metade,base
+PERDIÇÃO,1,DIVINA,NECROMANCIA,padrão,curto,cena,criaturas escolhidas,-,base
+TOQUE DA MORTE,5,UNIVERSAL,NECROMANCIA,padrão,toque, instantânea,1 criatura,ver texto,base
+MIASMA MEFITICO,3,DIVINA,NECROMANCIA,padrão,médio,instantânea,nuvem com 6m de raio,ver texto,base
+POEIRA DA PODRIDÃO,3,DIVINA,NECROMANCIA,padrão,médio,cena,nuvem com 6m de raio,ver texto,base
+EXECUÇÃO DE THWOR,1,DIVINA,NECROMANCIA,movimento,curto, 1 rodada, 1 humanoide sob efeito de uma condição de medo,Vontade anula,deuses
+INFORTÚNIO DE SSZZAAS,1,DIVINA,NECROMANCIA,padrão,curto,cena,1 criatura,Vontade anula,deuses
+ESCURIDÃO,1,UNIVERSAL,NECROMANCIA,padrão,curto,cena,1 objeto,Vontade anula,base
+ASSASSINO FANTASMAGORICO,4,ARCANA,NECROMANCIA,padrão,longo,cena,1 criatura,"Vontade anula, Fortitude parcial",base
+AMEDRONTAR,1,ARCANA,NECROMANCIA,padrão,curto,cena,1 animal ou humanoide,Vontade parcial,base
+ROUBAR A ALMA,5,UNIVERSAL,NECROMANCIA,padrão,curto,permanente,1 criatura,Vontade parcial,base
+CONJURAR ARMADILHA,2,ARCANA,TRANSMUTAÇÃO,completa,curto,permanente, 1 armadilha conjurada,-,herois
+POÇÃO EXPLOSIVA,2,ARCANA,TRANSMUTAÇÃO,padrão,curto,cena, 1 poção,-,herois
+ARMA DE JADE,1,DIVINA,TRANSMUTAÇÃO,padrão,toque,cena,1 arma,-,deuses
+ARMAMENTO DA NATUREZA,1,DIVINA,TRANSMUTAÇÃO,padrão,toque,cena,1 arma,-,base
+TOQUE DO HORIZONTE,1,ARCANA,TRANSMUTAÇÃO,padrão,toque,cena,1 arma de ataque à distância,-,herois
+ARMA MÁGICA,1,UNIVERSAL,TRANSMUTAÇÃO,padrão,toque,cena,1 arma empunhada,-,base
+MAQUINA DE COMBATE,2,ARCANA,TRANSMUTAÇÃO,padrão,toque,cena,1 construto,-,herois
+FÍSICO DIVINO,2,DIVINA,TRANSMUTAÇÃO,padrão,toque,cena,1 criatura,-,base
+PRIMOR ATLÉTICO,1,ARCANA,TRANSMUTAÇÃO,padrão,toque,cena,1 criatura,-,base
+VELOCIDADE,2,ARCANA,TRANSMUTAÇÃO,padrão,curto,sustentada,1 criatura,-,base
+QUEDA SUAVE,1,ARCANA,TRANSMUTAÇÃO,reação,curto, até chegar ao solo ou cena,1 criatura ou objeto Grande ou menor,-,base
+ALTERAR TAMANHO,2,ARCANA,TRANSMUTAÇÃO,padrão,curto,1 dia,1 objeto,-,base
+CONTROLAR MADEIRA,2,DIVINA,TRANSMUTAÇÃO,padrão,médio,cena,1 objeto de madeira Grande ou menor,-,base
+ABENÇOAR ALIMENTOS,1,DIVINA,TRANSMUTAÇÃO,padrão,curto,cena,alimento para 1 criatura,-,base
+ARSENAL DE ALLIHANNA,1,DIVINA,TRANSMUTAÇÃO,padrão,pessoal,cena,arma criada em sua mão,-,deuses
+CONTROLAR A GRAVIDADE,4,ARCANA,TRANSMUTAÇÃO,padrão,médio,sustentada,cubo de 12m de lado,-,base
+CONTROLAR O CLIMA,4,DIVINA,TRANSMUTAÇÃO,completa,2km, 4d12 horas,esfera com 2km de raio,-,base
+Pântano Vitriólico,4,ARCANA,TRANSMUTAÇÃO,padrão,médio,cena,esfera de 15m de raio,-,dragao
+TRANSMUTAR OBJETOS,1,ARCANA,TRANSMUTAÇÃO,padrão,toque,cena,matéria-prima,-,base
+ANIMAR OBJETOS,4,ARCANA,TRANSMUTAÇÃO,padrão,médio,cena,ver texto,-,base
+CONTROLAR O TEMPO,5,ARCANA,TRANSMUTAÇÃO,padrão,curto, ver texto,ver texto,-,base
+TELECINESIA,3,ARCANA,TRANSMUTAÇÃO,padrão,médio,ver texto,ver texto,-,base
+Bênção da Dragoa Rainha,4,UNIVERSAL,TRANSMUTAÇÃO,completa,pessoal,sustentada,você,-,dragao
+FORMA ETÉREA,4,ARCANA,TRANSMUTAÇÃO,completa,pessoal,sustentada,você,-,base
+MAAAIS KLUNC,1,ARCANA,TRANSMUTAÇÃO,padrão,pessoal,cena,você,-,herois
+MAGIA DADIVOSA,1,DIVINA,TRANSMUTAÇÃO,movimento,pessoal,cena ou até ser descarregado,você,-,deuses
+METAMORFOSE,2,ARCANA,TRANSMUTAÇÃO,padrão,pessoal,cena,você,-,base
+OSSOS DE ADAMANTE,1,ARCANA,TRANSMUTAÇÃO,padrão,pessoal,cena,você,-,herois
+PELE DE PEDRA,3,UNIVERSAL,TRANSMUTAÇÃO,padrão,pessoal,cena,você,-,base
+PISCAR,2,ARCANA,TRANSMUTAÇÃO,padrão,pessoal,cena,você,-,herois
+POTÊNCIA DIVINA,3,DIVINA,TRANSMUTAÇÃO,padrão,pessoal, sustentada,você,-,base
+PUNHO DE MITRAL,1,ARCANA,TRANSMUTAÇÃO,padrão,pessoal,cena,você,-,herois
+TOQUE DE MEGALOKK,1,DIVINA,TRANSMUTAÇÃO,padrão,pessoal,cena,você,-,deuses
+TRANSFORMAÇÃO DE GUERRA,3,ARCANA,TRANSMUTAÇÃO,padrão,pessoal,sustentada,você,-,base
+TRANSFORMAÇÃO EM DRAGÃO,4,ARCANA,TRANSMUTAÇÃO,completa,pessoal,sustentada,você,-,ameacas
+VOO,3,ARCANA,TRANSMUTAÇÃO,padrão,pessoal,cena,você,-,base
+DESINTEGRAR,4,ARCANA,TRANSMUTAÇÃO,padrão,médio,instantânea,1 criatura ou objeto,Fortitude parcial,base
+CONTROLAR PLANTAS,1,DIVINA,TRANSMUTAÇÃO,padrão,curto,cena, quadrado com 9m de lado,Reflexos anula,base
+Velocidade do Relâmpago,4,ARCANA,TRANSMUTAÇÃO,padrão,pessoal,sustentada,você,Reflexos reduz à metade,dragao
+CONTROLAR TERRA,3,DIVINA,TRANSMUTAÇÃO,padrão,longo,instantânea,"9 cubos com 1,5m de lado",ver texto,base
+CONTROLAR AGUA,3,DIVINA,TRANSMUTAÇÃO,padrão,longo,cena,esfera com 30m de raio,ver texto,base
+CONTROLAR AR,2,DIVINA,TRANSMUTAÇÃO,padrão,médio,cena,ver texto,ver texto,dragao
+DESEJO,5,ARCANA,TRANSMUTAÇÃO,completa,ver texto,ver texto,ver texto,ver texto,base
